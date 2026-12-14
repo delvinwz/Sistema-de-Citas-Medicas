@@ -1,9 +1,8 @@
 name: Sistema de Citas Medicas CI
 
 on:
+  workflow_dispatch:
   push:
-    branches:
-      - principal
 
 jobs:
   validacion:
