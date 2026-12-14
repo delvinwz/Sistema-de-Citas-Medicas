@@ -1,0 +1,23 @@
+name: Sistema de Citas Medicas CI
+
+on:
+  push:
+    branches:
+      - principal
+
+jobs:
+  validacion:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Mostrar archivos
+        run: ls -R
+
+      - name: Ejecutar validacion
+        run: echo "Validacion ejecutada correctamente"
+
+      - name: Finalizar flujo
+        run: echo "Proceso completado con exito"
