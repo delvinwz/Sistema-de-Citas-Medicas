@@ -1,5 +1,7 @@
-# Sistema-de-Citas-Medicas
-Sistema digital para gestionar citas médicas en línea.
-## Actualización Semana 6
- 
-Implementación de Integración Continua mediante GitHub Actions para el Sistema de Citas Médicas.
+ Actualización Semana 7
+
+Implementación de Gestión de Configuración utilizando GitHub.
+
+Se utilizaron ramas de desarrollo, commits descriptivos, Pull Requests y control de versiones para mejorar la organización del proyecto Sistema de Citas Médicas.
+
+Se creó una estrategia de trabajo basada en ramas, una integración controlada mediante Pull Requests y una versión identificable del sistema.
